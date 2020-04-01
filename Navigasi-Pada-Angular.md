@@ -47,7 +47,7 @@
 
 ![image](https://user-images.githubusercontent.com/62321033/78164446-f513d480-7473-11ea-9c92-b600e36719e6.png)
 
-12. Untuk memasukan foto _<img width="300px" alt="Angular Logo" src="assets/hana.jpeg">_ kemudian foto masukan pada folder _assets_.
+12. Untuk memasukan foto, ketik seperti pada gambar dibawah ini kemudian foto masukan pada folder _assets_.
 
 ![image](https://user-images.githubusercontent.com/62321033/78165053-f4c80900-7474-11ea-95ad-c1f5404d2d72.png)
 
