@@ -21,7 +21,7 @@
 
 ![image](https://user-images.githubusercontent.com/62321033/78161911-56d23f80-7470-11ea-88b3-c3ae69285fcb.png)
 
-6. Selanjutnya kita mengatur routing nya agar ketika navigasi praktikum akan memunculkan halaman praktikum yang kita buat.
+6. Selanjutnya kita mengatur routing nya agar ketika kita klik navigasi praktikum akan memunculkan halaman praktikum yang kita buat.
 
 ![image](https://user-images.githubusercontent.com/62321033/78162204-b597b900-7470-11ea-9d33-5a0c42f03404.png)
 
