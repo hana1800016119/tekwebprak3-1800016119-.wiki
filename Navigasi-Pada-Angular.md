@@ -60,3 +60,10 @@
 14. Jika navigasi _back_ di klik maka halaman akan hilang.
 
 ![image](https://user-images.githubusercontent.com/62321033/78164939-c2b6a700-7474-11ea-8cea-ef4b53d67f3b.png)
+
+15. Push file ke dalam github menggunakan gitbash.
+
+![image](https://user-images.githubusercontent.com/62321033/78166220-a287e780-7476-11ea-85eb-606b84a908ff.png)
+
+![image](https://user-images.githubusercontent.com/62321033/78166303-be8b8900-7476-11ea-8021-3e2e76b8bdbc.png)
+
