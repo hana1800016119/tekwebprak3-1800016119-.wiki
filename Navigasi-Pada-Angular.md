@@ -9,6 +9,8 @@
 
 3. Buat halaman baru pada gitbash dengan menggunakan ng g component pages/praktikum.
 
+![image](https://user-images.githubusercontent.com/62321033/78165508-9ea79580-7475-11ea-880e-6bc3f91bab7c.png)
+
 ![image](https://user-images.githubusercontent.com/62321033/78160087-a7946900-746d-11ea-891c-25c0cd94c9ff.png)
 
 4. Setelah berhasil membuat halaman akan muncul folder baru didalam folder app secara otomatis.
